@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cache directory for temporary camera captures -->
+    <cache-path name="cache" path="." />
+
+    <!-- Internal files directory for saved receipts -->
+    <files-path name="files" path="." />
+    <files-path name="receipts" path="receipts/" />
+</paths>

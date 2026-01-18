@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Milio Orange & Black Theme -->
+    <color name="ic_launcher_background">#0A0A0A</color>
+
+    <!-- Primary colors -->
+    <color name="milio_orange">#FF8C00</color>
+    <color name="milio_orange_light">#FFB84D</color>
+    <color name="milio_orange_dark">#B34700</color>
+    <color name="milio_black">#0A0A0A</color>
+    <color name="milio_dark_surface">#1E1E1E</color>
+</resources>

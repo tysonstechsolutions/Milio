@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Milio</string>
+
+    <!-- Categories -->
+    <string name="category_health">Health</string>
+    <string name="category_food">Food</string>
+    <string name="category_money">Money</string>
+    <string name="category_fitness">Fitness</string>
+    <string name="category_home">Home</string>
+    <string name="category_personal">Personal</string>
+    <string name="category_business">Business</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">Today\'s Schedule</string>
+    <string name="gym_day">GYM DAY</string>
+    <string name="rest_day">REST DAY</string>
+    <string name="now">NOW</string>
+
+    <!-- Status -->
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_skipped">Skipped</string>
+
+    <!-- Quick Stats -->
+    <string name="work_today">Work Today</string>
+    <string name="medication_streak">Meds Streak</string>
+    <string name="workout_streak">Gym Streak</string>
+
+    <!-- Common -->
+    <string name="done">Done</string>
+    <string name="skip">Skip</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <!-- Widget -->
+    <string name="widget_name">Milio Schedule</string>
+    <string name="widget_description">Shows your current schedule block and upcoming tasks</string>
+    <string name="widget_work_today">Work Today:</string>
+    <string name="widget_refresh">Refresh widget</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_description">Milio uses accessibility to read screen content for Work offer analysis, automate UI actions, and provide hands-free assistance. This enables auto-analysis of delivery offers and smart automation features.</string>
+
+    <!-- Device Admin -->
+    <string name="device_admin_description">Milio device admin enables bedtime mode (locking device) and focus mode enforcement.</string>
+
+    <!-- Notification Service -->
+    <string name="notification_service_description">Milio notification access allows reading and managing all notifications for smart summaries and priority sorting.</string>
+
+    <!-- Backup -->
+    <string name="backup_export">Export Data</string>
+    <string name="backup_import">Import Data</string>
+    <string name="backup_export_success">Backup exported successfully</string>
+    <string name="backup_import_success">Imported %d items</string>
+    <string name="backup_error">Backup failed: %s</string>
+    <string name="backup_confirm_import">This will add data from the backup. Continue?</string>
+    <string name="backup_confirm_clear">Clear all data before import?</string>
+</resources>
