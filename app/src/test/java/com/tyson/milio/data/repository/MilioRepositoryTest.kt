@@ -20,7 +20,6 @@ class MilioRepositoryTest {
     private lateinit var database: MilioDatabase
     private lateinit var taskDao: TaskDao
     private lateinit var scheduleBlockDao: ScheduleBlockDao
-    private lateinit var sparkShiftDao: SparkShiftDao
     private lateinit var streakDao: StreakDao
     private lateinit var quickWinDao: QuickWinDao
     private lateinit var cleaningTaskDao: CleaningTaskDao
@@ -33,7 +32,6 @@ class MilioRepositoryTest {
         database = mockk()
         taskDao = mockk(relaxed = true)
         scheduleBlockDao = mockk(relaxed = true)
-        sparkShiftDao = mockk(relaxed = true)
         streakDao = mockk(relaxed = true)
         quickWinDao = mockk(relaxed = true)
         cleaningTaskDao = mockk(relaxed = true)
@@ -42,7 +40,6 @@ class MilioRepositoryTest {
 
         every { database.taskDao() } returns taskDao
         every { database.scheduleBlockDao() } returns scheduleBlockDao
-        every { database.sparkShiftDao() } returns sparkShiftDao
         every { database.streakDao() } returns streakDao
         every { database.quickWinDao() } returns quickWinDao
         every { database.cleaningTaskDao() } returns cleaningTaskDao
